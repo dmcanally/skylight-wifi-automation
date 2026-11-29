@@ -28,8 +28,8 @@ td4azV/zSReDBSbGl7Nsh9QmRMmBosCuugxjtEF9fM/tpvMGtTCu3HE=
 """
 API_KEY = "test-api-key-do-not-log"
 PASSWORD = "test-skylight-password-do-not-log"
-# RFC 7042 documentation MAC, RFC 5737 documentation address, generic device name.
-MAC = "00:00:5e:00:53:01"
+# Locally administered placeholder MAC, RFC 5737 documentation address, generic device name.
+MAC = "02:00:00:00:00:01"
 CLIENT_IP = "192.0.2.50"
 DEVICE_NAME = "tablet-1"
 CHICAGO = ZoneInfo("America/Chicago")

@@ -3,6 +3,16 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 *.pyc
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.db
+*.sqlite
+*.log
 .env
+.env.*
+!.env.example
 config.yaml
+.DS_Store
 
